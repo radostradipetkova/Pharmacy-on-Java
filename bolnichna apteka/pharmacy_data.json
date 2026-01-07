@@ -1,0 +1,77 @@
+{
+  "medicines": [
+    {
+      "id": 8,
+      "name": "gentamicin",
+      "price": 4.0,
+      "type": "ANTIBIOTIC"
+    },
+    {
+      "id": 7,
+      "name": "aaaa",
+      "price": 5.0,
+      "type": "ANALGESIC"
+    },
+    {
+      "id": 999887,
+      "name": "lopedium",
+      "price": 5.78,
+      "type": "ANALGESIC"
+    },
+    {
+      "id": 3333,
+      "name": "paracetamol",
+      "price": 7.35,
+      "type": "ANALGESIC"
+    }
+  ],
+  "patients": [
+    {
+      "id": 222,
+      "name": "radka"
+    },
+    {
+      "id": 442063849,
+      "name": "Iwan Iwanow"
+    },
+    {
+      "id": 999,
+      "name": "Alexander Atanasow"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 444,
+      "name": "nikola",
+      "specialty": "endokrinologiq"
+    },
+    {
+      "id": 564564,
+      "name": "Petur Kawalow",
+      "specialty": "endokrinologiq"
+    },
+    {
+      "id": 666,
+      "name": "R Petkowa",
+      "specialty": "gastrit i chrewni zabolqwaniq"
+    }
+  ],
+  "pharmacists": [
+    {
+      "id": 50,
+      "name": "Анна Кирилова (Default)"
+    },
+    {
+      "id": 655464,
+      "name": "bababababa"
+    },
+    {
+      "id": 66556,
+      "name": "Kriska"
+    },
+    {
+      "id": 777,
+      "name": "asran uzunuw"
+    }
+  ]
+}
